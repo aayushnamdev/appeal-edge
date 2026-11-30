@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.appeal-edge.com/blog/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -181,6 +181,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-funds-still-held-after-reserve-period/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-high-odr-suspension-appeal/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -273,6 +279,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/amazon-related-account-suspension-proof-of-separation/</loc>
     <lastmod>2026-09-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-related-account-third-party-link/</loc>
+    <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

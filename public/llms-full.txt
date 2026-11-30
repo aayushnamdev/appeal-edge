@@ -164,6 +164,13 @@
 
 ## Related account suspensions
 
+### Related Account Linked by a Third Party
+- URL: https://www.appeal-edge.com/blog/amazon-related-account-third-party-link/
+- Topic: Related account suspensions
+- Published: 2026-11-09
+- Summary: A former employee, agency or provider can trigger a related account notice. Here is how to trace the link and prove the relationship has ended.
+- Sections: Why do third parties cause related account notices? / Why is a flat denial a mistake? / How do you work out who the link is? / What evidence shows a third party relationship has ended? / What if the association is simply wrong? / What does a good separation file look like? / What mistakes make related account appeals fail? / How can you avoid a repeat? / When should you submit? / Frequently asked questions / Or scan your notice first.
+
 ### Amazon Related Account: Proof Of Separation
 - URL: https://www.appeal-edge.com/blog/amazon-related-account-suspension-proof-of-separation/
 - Topic: Related account suspensions
@@ -402,6 +409,13 @@
 - Published: 2026-11-09
 - Summary: A fast Amazon appeal rejection usually points at what the plan says. Here is what we commonly see behind it and how to write a plan that gets read.
 - Sections: Why does an Amazon appeal get rejected within minutes? / Does copying a public template hurt your appeal? / What is the difference between an apology and a root cause? / Why do mismatched documents get rejected so quickly? / What should a plan that gets read actually contain? / How long should you wait before you change course? / What does a stronger opening look like? / What mistakes do sellers repeat most? / What should you do after a fast rejection? / Frequently asked questions / Or scan your notice first.
+
+### Funds Still Held After 90 Days? Next Steps
+- URL: https://www.appeal-edge.com/blog/amazon-funds-still-held-after-reserve-period/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-11-09
+- Summary: Reserve window over and Amazon funds still locked? Here is how a funds review works, what the interview covers and what evidence to prepare.
+- Sections: Why are my funds still held after 90 days? / Is a funds review separate from reinstatement? / What happens in a funds disbursement interview? / What if original purchase orders are missing? / What if the suspension itself is the obstacle? / What should a funds evidence file contain? / How should you prepare for the interview? / What mistakes delay a funds review? / What are the practical next steps? / Frequently asked questions / Or scan your notice first.
 
 ### Amazon ASIN Suspended: How to Appeal
 - URL: https://www.appeal-edge.com/blog/amazon-asin-suspended-listing-removed-appeal/

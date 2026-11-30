@@ -60,6 +60,7 @@
 - [Amazon Intellectual Property Complaint: Appeal](https://www.appeal-edge.com/blog/amazon-ip-complaint-suspension-appeal/): An Amazon intellectual property complaint isn't reviewed by Amazon itself, it's enforced on the rights owner's word. Here's what actually resolves it.
 
 ### Related account suspensions
+- [Related Account Linked by a Third Party](https://www.appeal-edge.com/blog/amazon-related-account-third-party-link/): A former employee, agency or provider can trigger a related account notice. Here is how to trace the link and prove the relationship has ended.
 - [Amazon Related Account: Proof Of Separation](https://www.appeal-edge.com/blog/amazon-related-account-suspension-proof-of-separation/): Denying the link rarely works. Here is the specific documentation that proves two flagged accounts are genuinely separate businesses.
 - [Amazon Related Account Suspension Appeal](https://www.appeal-edge.com/blog/amazon-related-account-suspension-appeal/): An Amazon related account suspension links your account to one you never opened. Here's exactly why that happens and what your appeal needs to prove.
 
@@ -101,6 +102,7 @@
 
 ### Appeal process, timelines and costs
 - [Amazon Appeal Rejected in Minutes: Why](https://www.appeal-edge.com/blog/amazon-appeal-rejected-within-minutes/): A fast Amazon appeal rejection usually points at what the plan says. Here is what we commonly see behind it and how to write a plan that gets read.
+- [Funds Still Held After 90 Days? Next Steps](https://www.appeal-edge.com/blog/amazon-funds-still-held-after-reserve-period/): Reserve window over and Amazon funds still locked? Here is how a funds review works, what the interview covers and what evidence to prepare.
 - [Amazon ASIN Suspended: How to Appeal](https://www.appeal-edge.com/blog/amazon-asin-suspended-listing-removed-appeal/): A suspended ASIN is a listing level action, not an account suspension. Here is how to tell which you have, what Amazon wants and how to appeal.
 - [How to Read an Amazon Suspension Notice](https://www.appeal-edge.com/blog/how-to-read-amazon-suspension-notice/): Your suspension notice already says what Amazon wants. Here is how to find the violation type, the evidence it asks for and what to do next.
 - [Amazon Account Suspended Before First Sale](https://www.appeal-edge.com/blog/amazon-account-suspended-before-first-sale/): Suspended before you ever made a sale on Amazon. Here is why that happens on new accounts, often tied to verification or Section 3, and how to respond.
