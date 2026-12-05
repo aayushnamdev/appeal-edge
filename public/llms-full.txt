@@ -69,6 +69,13 @@
 
 ## Plan of Action
 
+### Amazon POA Preventative Measures Examples
+- URL: https://www.appeal-edge.com/blog/amazon-plan-of-action-preventative-measures-examples/
+- Topic: Plan of Action
+- Published: 2026-12-05
+- Summary: Preventative measures are where many appeals fall short. See weak and strong examples and learn how to write steps Amazon believes.
+- Sections: What makes preventative measures weak? / What does a weak example look like? / What does a strong example look like? / How do you match measures to the root cause? / Why was my plan rejected as insufficient? / Frequently asked questions / Or scan your notice first.
+
 ### Amazon Root Cause Examples By Violation Type
 - URL: https://www.appeal-edge.com/blog/amazon-plan-of-action-root-cause-examples/
 - Topic: Plan of Action
@@ -402,6 +409,34 @@
 - Sections: Why "we'll do better" doesn't pass the first screen / The four parts of a POA that actually gets read / If you're not sure what actually caused the spike / What Amazon's reviewers are actually checking / Frequently asked questions
 
 ## Appeal process, timelines and costs
+
+### Amazon Buyer Seller Messaging Violation Appeal
+- URL: https://www.appeal-edge.com/blog/amazon-buyer-seller-messaging-violation-appeal/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-05
+- Summary: Suspended for how you contacted buyers? Learn what counts as a messaging violation and how to write an appeal that fixes it.
+- Sections: What counts as a violation? / How do you find the cause? / What goes in the plan of action? / Could automation be the cause? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Detail Page Abuse Suspension: Appeal
+- URL: https://www.appeal-edge.com/blog/amazon-detail-page-abuse-suspension-appeal/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-05
+- Summary: Detail page abuse can suspend a listing or account. Learn what triggers it and how to write a plan of action that fixes it.
+- Sections: What can trigger detail page abuse? / How do you find the cause? / What goes in the plan of action? / What evidence helps? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Product Safety Complaint: Appeal Steps
+- URL: https://www.appeal-edge.com/blog/amazon-product-safety-complaint-appeal/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-05
+- Summary: Amazon flagged a product for safety or compliance? Here is what to gather, how to answer and what a plan of action must show.
+- Sections: What triggers a safety or compliance notice? / What documents should you gather? / How do you write the plan of action? / How is this different from a restricted products case? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Tax Interview Failed: Deactivated Fix
+- URL: https://www.appeal-edge.com/blog/amazon-tax-interview-failed-account-deactivated/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-05
+- Summary: Amazon deactivated your account over tax information. Here is why it happens, how to correct the details and how to ask for review.
+- Sections: Why does the tax interview fail? / What should you check? / How do you ask for review? / What about your money? / Frequently asked questions / Or scan your notice first.
 
 ### Suspended vs Deactivated vs Blocked on Amazon
 - URL: https://www.appeal-edge.com/blog/amazon-account-suspended-vs-deactivated-vs-blocked/

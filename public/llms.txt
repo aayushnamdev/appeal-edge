@@ -43,6 +43,7 @@
 - [Appeal Edge Blog](https://www.appeal-edge.com/blog/): Guides on Amazon suspension types and how to appeal them
 
 ### Plan of Action
+- [Amazon POA Preventative Measures Examples](https://www.appeal-edge.com/blog/amazon-plan-of-action-preventative-measures-examples/): Preventative measures are where many appeals fall short. See weak and strong examples and learn how to write steps Amazon believes.
 - [Amazon Root Cause Examples By Violation Type](https://www.appeal-edge.com/blog/amazon-plan-of-action-root-cause-examples/): The root cause section fails more appeals than any other. Here is a worked, specific example for five common violation types.
 - [Writing Your First Amazon Plan of Action](https://www.appeal-edge.com/blog/first-amazon-appeal-plan-of-action-new-seller/): Writing your first Amazon plan of action with no prior appeal experience. Here is the structure that gets read, for someone doing this the first time.
 - [Amazon POA Examples by Violation Type](https://www.appeal-edge.com/blog/amazon-plan-of-action-examples-by-violation-type/): A generic example does not fit your case. See a worked Plan of Action opening for each major Amazon violation type, with a link to the full appeal guide.
@@ -101,6 +102,10 @@
 - [Amazon High ODR (Order Defect Rate) Suspension](https://www.appeal-edge.com/blog/amazon-high-odr-suspension-appeal/): A high Order Defect Rate suspension is about a measurable pattern, not one bad review. Here's how to build a Plan of Action that proves it.
 
 ### Appeal process, timelines and costs
+- [Amazon Buyer Seller Messaging Violation Appeal](https://www.appeal-edge.com/blog/amazon-buyer-seller-messaging-violation-appeal/): Suspended for how you contacted buyers? Learn what counts as a messaging violation and how to write an appeal that fixes it.
+- [Amazon Detail Page Abuse Suspension: Appeal](https://www.appeal-edge.com/blog/amazon-detail-page-abuse-suspension-appeal/): Detail page abuse can suspend a listing or account. Learn what triggers it and how to write a plan of action that fixes it.
+- [Amazon Product Safety Complaint: Appeal Steps](https://www.appeal-edge.com/blog/amazon-product-safety-complaint-appeal/): Amazon flagged a product for safety or compliance? Here is what to gather, how to answer and what a plan of action must show.
+- [Amazon Tax Interview Failed: Deactivated Fix](https://www.appeal-edge.com/blog/amazon-tax-interview-failed-account-deactivated/): Amazon deactivated your account over tax information. Here is why it happens, how to correct the details and how to ask for review.
 - [Suspended vs Deactivated vs Blocked on Amazon](https://www.appeal-edge.com/blog/amazon-account-suspended-vs-deactivated-vs-blocked/): Amazon uses suspended, deactivated and blocked in different ways. Here is how to tell them apart and why it changes how you appeal.
 - [Amazon Account Under Review: What It Means](https://www.appeal-edge.com/blog/amazon-account-under-review-meaning/): Amazon says your seller account is under review. Here is what that status means, what to check first and what to avoid doing while you wait.
 - [Amazon Late Shipment Rate Suspension: Appeal](https://www.appeal-edge.com/blog/amazon-late-shipment-rate-suspension-appeal/): Suspended for late shipments or cancellations? Learn what Amazon measures, how to find the cause and how to write a plan of action that fixes it.
