@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.appeal-edge.com/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -139,6 +139,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-category-approval-how-to-get-ungated/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-code-of-conduct-violation-appeal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-commingled-inventory-counterfeit-complaint/</loc>
     <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -187,6 +199,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-expired-product-complaint-appeal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-fair-pricing-policy-violation-appeal/</loc>
     <lastmod>2026-08-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -201,6 +219,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/amazon-fba-commingling-inauthentic-complaints/</loc>
     <lastmod>2026-08-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-fba-reimbursement-lost-damaged-stock/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -465,6 +489,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/amazon-velocity-review-suspension-appeal/</loc>
     <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-video-call-verification-prepare/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
