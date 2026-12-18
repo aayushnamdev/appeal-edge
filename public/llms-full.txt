@@ -410,6 +410,41 @@
 
 ## Appeal process, timelines and costs
 
+### Amazon Bank Account Verification Failed: Fix
+- URL: https://www.appeal-edge.com/blog/amazon-bank-account-verification-failed/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-18
+- Summary: Bank account verification failed on Amazon? Learn the usual mismatches, what statement format helps and how to avoid a hold on your payments.
+- Sections: Why does verification fail? / What should you check? / How do you resubmit? / What if funds are already held? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Brand Approval Denied: What to Do Next
+- URL: https://www.appeal-edge.com/blog/amazon-brand-approval-denied-next-steps/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-18
+- Summary: Amazon denied your brand approval request. Learn how brand gating differs from category gating, when an authorisation letter helps and what to avoid.
+- Sections: How is brand gating different? / Why was it denied? / When does an authorisation letter help? / What else should you consider? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Deceptive Activity Deactivation: Appeal
+- URL: https://www.appeal-edge.com/blog/amazon-deceptive-activity-deactivation-appeal/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-18
+- Summary: Deactivated for deceptive or fraudulent activity? The label sounds severe but the trigger is often a document or verification mismatch. Find it first.
+- Sections: What does Amazon mean by deceptive activity? / What are the common triggers? / How do you find the one that applies? / What goes in the appeal? / Frequently asked questions / Or scan your notice first.
+
+### Lost the Amazon Buy Box? The Real Reasons
+- URL: https://www.appeal-edge.com/blog/amazon-lost-buy-box-real-reasons/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-18
+- Summary: Lost the Buy Box on Amazon? Price is only one factor. Use this checklist to check eligibility, account health, fulfilment and listing issues.
+- Sections: Are you eligible at all? / Which factors does Amazon weigh? / How do you diagnose it? / What about repricers? / Frequently asked questions / Or scan your notice first.
+
+### Suspended for Filing IP Reports on Amazon
+- URL: https://www.appeal-edge.com/blog/amazon-suspended-for-filing-ip-reports/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-18
+- Summary: Brand owners can lose accounts for filing IP reports Amazon sees as unfounded. Learn how it happens and how to appeal with evidence of your rights.
+- Sections: How does this happen? / What does Amazon want to see? / How do you present it? / What about the other seller? / Frequently asked questions / Or scan your notice first.
+
 ### Amazon Category Approval: How to Get Ungated
 - URL: https://www.appeal-edge.com/blog/amazon-category-approval-how-to-get-ungated/
 - Topic: Appeal process, timelines and costs
