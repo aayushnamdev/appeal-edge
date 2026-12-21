@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.appeal-edge.com/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -45,6 +45,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/ai-generated-amazon-listings-without-suspension-risk/</loc>
     <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-account-health-assurance-explained/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -327,6 +333,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/amazon-late-shipment-rate-suspension-appeal/</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-listing-changed-without-permission/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -631,6 +643,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/reinstate-old-suspended-amazon-account/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/selling-on-amazon-uk-and-eu-checklist/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/should-i-open-new-amazon-account-after-suspension/</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -645,6 +669,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/used-sold-as-new-plan-of-action-template/</loc>
     <lastmod>2026-09-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/weekly-amazon-account-health-checklist/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -317,6 +317,20 @@
 
 ## Performance metrics and policy violations
 
+### Amazon Account Health Assurance: What It Is
+- URL: https://www.appeal-edge.com/blog/amazon-account-health-assurance-explained/
+- Topic: Performance metrics and policy violations
+- Published: 2026-12-21
+- Summary: Account Health Assurance rewards sellers with strong account health. Learn what it offers, who qualifies and what it does not protect you from.
+- Sections: What is it? / Who qualifies? / What does it not do? / How do you stay in good standing? / Frequently asked questions / Or scan your notice first.
+
+### Weekly Amazon Account Health Checklist
+- URL: https://www.appeal-edge.com/blog/weekly-amazon-account-health-checklist/
+- Topic: Performance metrics and policy violations
+- Published: 2026-12-21
+- Summary: A fifteen minute weekly routine to catch Amazon account problems early. Check metrics, warnings, listings and access before a notice arrives.
+- Sections: What should you check? / What do you do with what you find? / Which guides help? / How does the log help? / Frequently asked questions / Or scan your notice first.
+
 ### Section 3 Triage: Where to Start
 - URL: https://www.appeal-edge.com/blog/amazon-section-3-triage-checklist/
 - Topic: Performance metrics and policy violations
@@ -431,6 +445,13 @@
 - Summary: FBA shipment stuck in receiving for too long? Learn when to wait, when to open a case and which shipment records to keep.
 - Sections: Why does it happen? / What should you check first? / When should you open a case? / What if units never arrive? / Frequently asked questions / Or scan your notice first.
 
+### Amazon Listing Changed Without Permission
+- URL: https://www.appeal-edge.com/blog/amazon-listing-changed-without-permission/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-21
+- Summary: Your Amazon listing details changed and you did not do it. Learn how the shared catalogue works, who can edit it and how to correct it.
+- Sections: Who can change a listing? / How do you find out what happened? / How do you correct it? / When is it a bigger problem? / Frequently asked questions / Or scan your notice first.
+
 ### Selling Recalled Products on Amazon: Appeal
 - URL: https://www.appeal-edge.com/blog/amazon-recalled-product-suspension-appeal/
 - Topic: Appeal process, timelines and costs
@@ -479,6 +500,20 @@
 - Published: 2026-12-21
 - Summary: Use Amazon Voice of the Customer to find why buyers are unhappy, fix the listing or product, and protect your account health before it slips.
 - Sections: What does the dashboard show? / How do you read it? / What do you fix? / Why does it protect your account? / Frequently asked questions / Or scan your notice first.
+
+### Reinstate an Old Suspended Amazon Account
+- URL: https://www.appeal-edge.com/blog/reinstate-old-suspended-amazon-account/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-21
+- Summary: Account suspended months or years ago? Learn whether an appeal is still possible, what to rebuild first and how to approach it with realistic expectations.
+- Sections: Is it still possible? / What should you rebuild first? / What changes the odds? / Should you open a new account? / Frequently asked questions / Or scan your notice first.
+
+### Selling on Amazon UK and EU: What to Check
+- URL: https://www.appeal-edge.com/blog/selling-on-amazon-uk-and-eu-checklist/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-21
+- Summary: Expanding to Amazon UK and EU? Check VAT, product compliance, packaging rules, returns and account setup before you list your first product.
+- Sections: What account steps come first? / Which compliance areas matter? / How do you reduce suspension risk? / Do tools help? / Frequently asked questions / Or scan your notice first.
 
 ### Amazon Bank Account Verification Failed: Fix
 - URL: https://www.appeal-edge.com/blog/amazon-bank-account-verification-failed/
