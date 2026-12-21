@@ -25,7 +25,7 @@ Notes
 
 ## Campaign 2: 35 posts, 5 a day, 17 to 23 Dec 2026
 
-**Drafted: 35 of 35. Published: 10 of 35** (updated 18 Dec 2026). Day 1 went live a day early, on 16 Dec. Day 2 went live on 17 Dec. Drafts live in `drafts/blog/<slug>/`, `published` is already set to the go live date. Policy points to verify are in `drafts/blog/CAMPAIGN2_POLICY_FLAGS.md`.
+**Drafted: 35 of 35. Published: 25 of 35** (updated 21 Dec 2026). Day 1 went live a day early, on 16 Dec. Day 2 went live on 17 Dec. Day 3 went live on 18 Dec (confirmed on /blog/ on 19 Dec). Day 4 and Day 5 (C2-16 to C2-25) both went live on 21 Dec. Drafts live in `drafts/blog/<slug>/`, `published` is already set to the go live date. Policy points to verify are in `drafts/blog/CAMPAIGN2_POLICY_FLAGS.md`.
 
 | # | Title | Slug | Status | Planned day | Go live date |
 |---|---|---|---|---|---|
@@ -39,21 +39,21 @@ Notes
 | C2-8 | Amazon Video Call Verification: How to Prepare | amazon-video-call-verification-prepare | published | Day 2 | 2026-12-17 |
 | C2-9 | Amazon Category Approval: How to Get Ungated | amazon-category-approval-how-to-get-ungated | published | Day 2 | 2026-12-17 |
 | C2-10 | Lost and Damaged FBA Stock: Reimbursement | amazon-fba-reimbursement-lost-damaged-stock | published | Day 2 | 2026-12-17 |
-| C2-11 | Amazon Deceptive Activity Deactivation: Appeal | amazon-deceptive-activity-deactivation-appeal | drafted | Day 3 | 2026-12-19 |
-| C2-12 | Suspended for Filing IP Reports on Amazon | amazon-suspended-for-filing-ip-reports | drafted | Day 3 | 2026-12-19 |
-| C2-13 | Amazon Bank Account Verification Failed: Fix | amazon-bank-account-verification-failed | drafted | Day 3 | 2026-12-19 |
-| C2-14 | Amazon Brand Approval Denied: What to Do Next | amazon-brand-approval-denied-next-steps | drafted | Day 3 | 2026-12-19 |
-| C2-15 | Lost the Amazon Buy Box? The Real Reasons | amazon-lost-buy-box-real-reasons | drafted | Day 3 | 2026-12-19 |
-| C2-16 | Unauthorised Seller Complaint on Amazon | amazon-unauthorised-seller-complaint-rights | drafted | Day 4 | 2026-12-20 |
-| C2-17 | Amazon Supplement Suspension: Appeal Guide | amazon-supplement-suspension-appeal-guide | drafted | Day 4 | 2026-12-20 |
-| C2-18 | Amazon Seller Account Security Checklist | amazon-seller-account-security-checklist | drafted | Day 4 | 2026-12-20 |
-| C2-19 | Amazon Brand Registry Rejected: What to Check | amazon-brand-registry-rejected-what-to-check | drafted | Day 4 | 2026-12-20 |
-| C2-20 | Amazon FBA Stock Stuck in Receiving | amazon-fba-stock-stuck-in-receiving | drafted | Day 4 | 2026-12-20 |
-| C2-21 | Amazon UK Seller Account Suspended: What to Do | amazon-uk-seller-account-suspended | drafted | Day 5 | 2026-12-21 |
-| C2-22 | Selling Recalled Products on Amazon: Appeal | amazon-recalled-product-suspension-appeal | drafted | Day 5 | 2026-12-21 |
-| C2-23 | Amazon Voice of the Customer: Fix Listings | amazon-voice-of-the-customer-fix-listings | drafted | Day 5 | 2026-12-21 |
-| C2-24 | Amazon Variation Errors: Fix Parent Child | amazon-variation-errors-fix-parent-child | drafted | Day 5 | 2026-12-21 |
-| C2-25 | Amazon Brand Protection Tools Compared | amazon-brand-protection-tools-compared | drafted | Day 5 | 2026-12-21 |
+| C2-11 | Amazon Deceptive Activity Deactivation: Appeal | amazon-deceptive-activity-deactivation-appeal | published | Day 3 | 2026-12-18 |
+| C2-12 | Suspended for Filing IP Reports on Amazon | amazon-suspended-for-filing-ip-reports | published | Day 3 | 2026-12-18 |
+| C2-13 | Amazon Bank Account Verification Failed: Fix | amazon-bank-account-verification-failed | published | Day 3 | 2026-12-18 |
+| C2-14 | Amazon Brand Approval Denied: What to Do Next | amazon-brand-approval-denied-next-steps | published | Day 3 | 2026-12-18 |
+| C2-15 | Lost the Amazon Buy Box? The Real Reasons | amazon-lost-buy-box-real-reasons | published | Day 3 | 2026-12-18 |
+| C2-16 | Unauthorised Seller Complaint on Amazon | amazon-unauthorised-seller-complaint-rights | published | Day 4 | 2026-12-21 |
+| C2-17 | Amazon Supplement Suspension: Appeal Guide | amazon-supplement-suspension-appeal-guide | published | Day 4 | 2026-12-21 |
+| C2-18 | Amazon Seller Account Security Checklist | amazon-seller-account-security-checklist | published | Day 4 | 2026-12-21 |
+| C2-19 | Amazon Brand Registry Rejected: What to Check | amazon-brand-registry-rejected-what-to-check | published | Day 4 | 2026-12-21 |
+| C2-20 | Amazon FBA Stock Stuck in Receiving | amazon-fba-stock-stuck-in-receiving | published | Day 4 | 2026-12-21 |
+| C2-21 | Amazon UK Seller Account Suspended: What to Do | amazon-uk-seller-account-suspended | published | Day 5 | 2026-12-21 |
+| C2-22 | Selling Recalled Products on Amazon: Appeal | amazon-recalled-product-suspension-appeal | published | Day 5 | 2026-12-21 |
+| C2-23 | Amazon Voice of the Customer: Fix Listings | amazon-voice-of-the-customer-fix-listings | published | Day 5 | 2026-12-21 |
+| C2-24 | Amazon Variation Errors: Fix Parent Child | amazon-variation-errors-fix-parent-child | published | Day 5 | 2026-12-21 |
+| C2-25 | Amazon Brand Protection Tools Compared | amazon-brand-protection-tools-compared | published | Day 5 | 2026-12-21 |
 | C2-26 | Reinstate an Old Suspended Amazon Account | reinstate-old-suspended-amazon-account | drafted | Day 6 | 2026-12-22 |
 | C2-27 | Amazon Account Health Assurance: What It Is | amazon-account-health-assurance-explained | drafted | Day 6 | 2026-12-22 |
 | C2-28 | Weekly Amazon Account Health Checklist | weekly-amazon-account-health-checklist | drafted | Day 6 | 2026-12-22 |
