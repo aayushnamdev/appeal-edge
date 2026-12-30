@@ -67,7 +67,7 @@ Notes
 
 ## Campaign 3: 45 posts for US sellers
 
-**Drafted: 45 of 45. Published: 10 of 45** (updated 25 Dec 2026). C3-1 to C3-10 went live on 25 Dec. Drafts live in `drafts/blog/<slug>/`. For unpublished drafts the `published` date in post.json is a placeholder: set it to the go live date.
+**Drafted: 45 of 45. Published: 30 of 45** (updated 30 Dec 2026). C3-1 to C3-10 went live on 25 Dec. C3-11 to C3-30 went live on 30 Dec. Drafts live in `drafts/blog/<slug>/`. For unpublished drafts the `published` date in post.json is a placeholder: set it to the go live date.
 
 | # | Title | Slug | Target search | Category | Status | Go live date | Live link |
 |---|---|---|---|---|---|---|---|
@@ -81,26 +81,26 @@ Notes
 | C3-8 | Amazon Main Image Requirements and Fixes | amazon-main-image-requirements-fixes | Amazon main image requirements | Listings and catalogue | published | 2026-12-25 | https://www.appeal-edge.com/blog/amazon-main-image-requirements-fixes/ |
 | C3-9 | Pesticide Flag on Your Amazon Listing | amazon-pesticide-listing-removed | Amazon listing removed pesticide claim | Account health and appeals | published | 2026-12-25 | https://www.appeal-edge.com/blog/amazon-pesticide-listing-removed/ |
 | C3-10 | Amazon Dangerous Goods Review: Get Cleared | amazon-dangerous-goods-hazmat-review | Amazon hazmat review safety data sheet | FBA operations | published | 2026-12-25 | https://www.appeal-edge.com/blog/amazon-dangerous-goods-hazmat-review/ |
-| C3-11 | Amazon Children's Product Certificate Request | amazon-childrens-product-certificate-request | Amazon Children's Product Certificate request | Account health and appeals | drafted |  |  |
-| C3-12 | Amazon A+ Content Rejected: How to Fix It | amazon-a-plus-content-rejected | Amazon A+ Content rejected | Listings and catalogue | drafted |  |  |
-| C3-13 | Amazon Patent Complaint and APEX Explained | amazon-patent-complaint-apex-explained | Amazon APEX patent complaint | Account health and appeals | drafted |  |  |
-| C3-14 | Amazon Error 5461 and Invalid UPC Fixes | amazon-error-5461-invalid-upc-fix | Amazon error 5461 invalid product ID | Listings and catalogue | drafted |  |  |
-| C3-15 | Amazon Inbound Placement Fee Explained | amazon-inbound-placement-service-fee | Amazon FBA inbound placement service fee | FBA operations | drafted |  |  |
-| C3-16 | Amazon Disease Claim Listing Removal: Fix | amazon-health-claim-listing-removal | Amazon listing removed for disease claims | Account health and appeals | drafted |  |  |
-| C3-17 | Amazon Error 8541: Fix Attribute Conflicts | amazon-error-8541-attribute-conflict | Amazon error 8541 | Listings and catalogue | drafted |  |  |
-| C3-18 | Amazon Compliance Document Request: Answer It | amazon-compliance-document-request | Amazon product compliance document request | Account health and appeals | drafted |  |  |
-| C3-19 | Amazon Low Inventory Level Fee Explained | amazon-low-inventory-level-fee | Amazon low inventory level fee | FBA operations | drafted |  |  |
-| C3-20 | Amazon Return Dissatisfaction Rate: Fix It | amazon-return-dissatisfaction-rate | Amazon return dissatisfaction rate | Account health and appeals | drafted |  |  |
-| C3-21 | Wrong Amazon Category: How to Change It | change-amazon-product-category-browse-node | how to change product category on Amazon | Listings and catalogue | drafted |  |  |
-| C3-22 | Amazon On Time Delivery Rate: Protect It | amazon-on-time-delivery-rate | Amazon on time delivery rate requirement | Account health and appeals | drafted |  |  |
-| C3-23 | Duplicate Amazon Listings: Request a Merge | amazon-duplicate-listings-merge-asin | how to merge duplicate ASINs on Amazon | Listings and catalogue | drafted |  |  |
-| C3-24 | Amazon Seller Fulfilled Prime Trial Problems | amazon-seller-fulfilled-prime-requirements | Seller Fulfilled Prime requirements | Account health and appeals | drafted |  |  |
-| C3-25 | Amazon Aged Inventory Surcharge: Avoid It | amazon-aged-inventory-surcharge | Amazon aged inventory surcharge | FBA operations | drafted |  |  |
-| C3-26 | Amazon Charge Method Failed: Account at Risk | amazon-charge-method-failed-deactivation | Amazon invalid charge method account deactivated | Account health and appeals | drafted |  |  |
-| C3-27 | Create Amazon Variations the Right Way | how-to-create-amazon-variation-family | how to create a variation listing on Amazon | Listings and catalogue | drafted |  |  |
-| C3-28 | Amazon Proof of Address Rejected: What Now | amazon-proof-of-address-rejected | Amazon utility bill proof of address rejected | Account health and appeals | drafted |  |  |
-| C3-29 | Amazon FBA Removal Orders: How They Work | amazon-fba-removal-orders-guide | how to create an Amazon removal order | FBA operations | drafted |  |  |
-| C3-30 | Amazon Sales Rank Abuse: How to Appeal | amazon-sales-rank-manipulation-appeal | Amazon sales rank manipulation appeal | Account health and appeals | drafted |  |  |
+| C3-11 | Amazon Children's Product Certificate Request | amazon-childrens-product-certificate-request | Amazon Children's Product Certificate request | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-childrens-product-certificate-request/ |
+| C3-12 | Amazon A+ Content Rejected: How to Fix It | amazon-a-plus-content-rejected | Amazon A+ Content rejected | Listings and catalogue | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-a-plus-content-rejected/ |
+| C3-13 | Amazon Patent Complaint and APEX Explained | amazon-patent-complaint-apex-explained | Amazon APEX patent complaint | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-patent-complaint-apex-explained/ |
+| C3-14 | Amazon Error 5461 and Invalid UPC Fixes | amazon-error-5461-invalid-upc-fix | Amazon error 5461 invalid product ID | Listings and catalogue | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-error-5461-invalid-upc-fix/ |
+| C3-15 | Amazon Inbound Placement Fee Explained | amazon-inbound-placement-service-fee | Amazon FBA inbound placement service fee | FBA operations | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-inbound-placement-service-fee/ |
+| C3-16 | Amazon Disease Claim Listing Removal: Fix | amazon-health-claim-listing-removal | Amazon listing removed for disease claims | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-health-claim-listing-removal/ |
+| C3-17 | Amazon Error 8541: Fix Attribute Conflicts | amazon-error-8541-attribute-conflict | Amazon error 8541 | Listings and catalogue | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-error-8541-attribute-conflict/ |
+| C3-18 | Amazon Compliance Document Request: Answer It | amazon-compliance-document-request | Amazon product compliance document request | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-compliance-document-request/ |
+| C3-19 | Amazon Low Inventory Level Fee Explained | amazon-low-inventory-level-fee | Amazon low inventory level fee | FBA operations | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-low-inventory-level-fee/ |
+| C3-20 | Amazon Return Dissatisfaction Rate: Fix It | amazon-return-dissatisfaction-rate | Amazon return dissatisfaction rate | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-return-dissatisfaction-rate/ |
+| C3-21 | Wrong Amazon Category: How to Change It | change-amazon-product-category-browse-node | how to change product category on Amazon | Listings and catalogue | published | 2026-12-30 | https://www.appeal-edge.com/blog/change-amazon-product-category-browse-node/ |
+| C3-22 | Amazon On Time Delivery Rate: Protect It | amazon-on-time-delivery-rate | Amazon on time delivery rate requirement | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-on-time-delivery-rate/ |
+| C3-23 | Duplicate Amazon Listings: Request a Merge | amazon-duplicate-listings-merge-asin | how to merge duplicate ASINs on Amazon | Listings and catalogue | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-duplicate-listings-merge-asin/ |
+| C3-24 | Amazon Seller Fulfilled Prime Trial Problems | amazon-seller-fulfilled-prime-requirements | Seller Fulfilled Prime requirements | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-seller-fulfilled-prime-requirements/ |
+| C3-25 | Amazon Aged Inventory Surcharge: Avoid It | amazon-aged-inventory-surcharge | Amazon aged inventory surcharge | FBA operations | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-aged-inventory-surcharge/ |
+| C3-26 | Amazon Charge Method Failed: Account at Risk | amazon-charge-method-failed-deactivation | Amazon invalid charge method account deactivated | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-charge-method-failed-deactivation/ |
+| C3-27 | Create Amazon Variations the Right Way | how-to-create-amazon-variation-family | how to create a variation listing on Amazon | Listings and catalogue | published | 2026-12-30 | https://www.appeal-edge.com/blog/how-to-create-amazon-variation-family/ |
+| C3-28 | Amazon Proof of Address Rejected: What Now | amazon-proof-of-address-rejected | Amazon utility bill proof of address rejected | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-proof-of-address-rejected/ |
+| C3-29 | Amazon FBA Removal Orders: How They Work | amazon-fba-removal-orders-guide | how to create an Amazon removal order | FBA operations | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-fba-removal-orders-guide/ |
+| C3-30 | Amazon Sales Rank Abuse: How to Appeal | amazon-sales-rank-manipulation-appeal | Amazon sales rank manipulation appeal | Account health and appeals | published | 2026-12-30 | https://www.appeal-edge.com/blog/amazon-sales-rank-manipulation-appeal/ |
 | C3-31 | Amazon Backend Search Terms: Use Them Well | amazon-backend-search-terms | Amazon backend search terms | Listings and catalogue | drafted |  |  |
 | C3-32 | A Second Amazon Seller Account: The Rules | second-amazon-seller-account-rules | can I have two Amazon seller accounts | Account health and appeals | drafted |  |  |
 | C3-33 | Trademark for Brand Registry: IP Accelerator | amazon-ip-accelerator-trademark-brand-registry | Amazon IP Accelerator trademark | Brand Registry | drafted |  |  |

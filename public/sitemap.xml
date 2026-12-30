@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.appeal-edge.com/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -45,6 +45,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/ai-generated-amazon-listings-without-suspension-risk/</loc>
     <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-a-plus-content-rejected/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -87,6 +93,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/amazon-account-under-review-meaning/</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-aged-inventory-surcharge/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -181,8 +193,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-charge-method-failed-deactivation/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-chargeback-claim-how-to-respond/</loc>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-childrens-product-certificate-request/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -195,6 +219,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/amazon-commingled-inventory-counterfeit-complaint/</loc>
     <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-compliance-document-request/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -253,6 +283,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-duplicate-listings-merge-asin/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-error-5461-invalid-upc-fix/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-error-8541-attribute-conflict/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-expired-product-complaint-appeal/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -289,6 +337,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-fba-removal-orders-guide/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-fba-stock-stuck-in-receiving/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -313,6 +367,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-health-claim-listing-removal/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-high-odr-suspension-appeal/</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -333,6 +393,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/amazon-inauthentic-complaint-no-invoice-appeal/</loc>
     <lastmod>2026-07-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-inbound-placement-service-fee/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -409,6 +475,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-low-inventory-level-fee/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-main-image-requirements-fixes/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -427,8 +499,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-on-time-delivery-rate/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-order-defect-rate-too-high-fix/</loc>
     <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-patent-complaint-apex-explained/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -487,6 +571,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-proof-of-address-rejected/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-recalled-product-suspension-appeal/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -523,8 +613,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-return-dissatisfaction-rate/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/amazon-review-manipulation-suspension-appeal/</loc>
     <lastmod>2026-08-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-sales-rank-manipulation-appeal/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -551,6 +653,12 @@
     <lastmod>2026-08-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/amazon-seller-fulfilled-prime-requirements/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.appeal-edge.com/blog/amazon-seller-identity-verification-failed-appeal/</loc>
@@ -673,6 +781,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.appeal-edge.com/blog/change-amazon-product-category-browse-node/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.appeal-edge.com/blog/first-amazon-appeal-plan-of-action-new-seller/</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -693,6 +807,12 @@
   <url>
     <loc>https://www.appeal-edge.com/blog/how-to-create-a-new-amazon-product-listing/</loc>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.appeal-edge.com/blog/how-to-create-amazon-variation-family/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -424,6 +424,146 @@
 
 ## Appeal process, timelines and costs
 
+### Amazon A+ Content Rejected: How to Fix It
+- URL: https://www.appeal-edge.com/blog/amazon-a-plus-content-rejected/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon A+ Content rejected? The usual causes are prices, warranties, shipping claims and competitor comparisons. See how to fix and resubmit cleanly.
+- Sections: What gets content rejected? / How do you fix a rejection? / What about health or performance claims? / Why can you not create A+ Content at all? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Aged Inventory Surcharge: Avoid It
+- URL: https://www.appeal-edge.com/blog/amazon-aged-inventory-surcharge/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Stock older than 181 days costs extra in FBA. See how Amazon measures age, what changes in 2027 and how to clear units before the charge.
+- Sections: What changes in 2027? / How do you find at risk units? / What are your options? / How do you stop it happening again? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Charge Method Failed: Account at Risk
+- URL: https://www.appeal-edge.com/blog/amazon-charge-method-failed-deactivation/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon account deactivated over a failed card or negative balance? Pay what you owe, fix the charge method and check every step to reactivate.
+- Sections: Why does the charge fail? / What are the steps? / What if the page keeps looping? / What about your inventory? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Children's Product Certificate Request
+- URL: https://www.appeal-edge.com/blog/amazon-childrens-product-certificate-request/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon asking for a Children's Product Certificate? Learn who issues it, what testing it rests on and how to answer the request so your listing returns.
+- Sections: Who issues the certificate? / What should the pack include? / Why does Amazon reject documents? / How do you stay compliant? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Compliance Document Request: Answer It
+- URL: https://www.appeal-edge.com/blog/amazon-compliance-document-request/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Got an Amazon compliance document request? Learn where to find it, what proof to upload, why files get rejected and what to do before the deadline.
+- Sections: What might Amazon ask for? / How do you prepare the upload? / Why do files get rejected? / What if you cannot get the documents? / Frequently asked questions / Or scan your notice first.
+
+### Duplicate Amazon Listings: Request a Merge
+- URL: https://www.appeal-edge.com/blog/amazon-duplicate-listings-merge-asin/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Two Amazon listings for one product split your sales and reviews. See how to confirm a true duplicate, request a merge and avoid abuse flags.
+- Sections: Is it really a duplicate? / How do you request a merge? / Why is a merge refused? / What if you created the duplicate? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Error 5461 and Invalid UPC Fixes
+- URL: https://www.appeal-edge.com/blog/amazon-error-5461-invalid-upc-fix/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon error 5461 blocks you from creating a listing. Check your barcode, brand name and permissions in the right order to clear the error.
+- Sections: What should you check first? / How do you get permission? / What about error 5665? / Still stuck? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Error 8541: Fix Attribute Conflicts
+- URL: https://www.appeal-edge.com/blog/amazon-error-8541-attribute-conflict/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon error 8541 means your data clashes with an existing ASIN. Match the attributes, check the barcode or prove the catalogue is wrong.
+- Sections: How do you read the error? / What fixes it? / What evidence helps? / Should you delete and relist? / Frequently asked questions / Or scan your notice first.
+
+### Amazon FBA Removal Orders: How They Work
+- URL: https://www.appeal-edge.com/blog/amazon-fba-removal-orders-guide/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: How Amazon FBA removal orders work: return, dispose or liquidate stock, what to expect on timing and how to check what comes back.
+- Sections: Return, dispose or liquidate? / How do you create one? / What should you check on arrival? / Can you remove stock while suspended? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Disease Claim Listing Removal: Fix
+- URL: https://www.appeal-edge.com/blog/amazon-health-claim-listing-removal/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon removed your listing for disease claims? Find the wording that triggered it, clean every field and packaging image, then appeal with proof.
+- Sections: Which wording gets flagged? / Where should you look? / How do you appeal? / What if the label carries the claim? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Inbound Placement Fee Explained
+- URL: https://www.appeal-edge.com/blog/amazon-inbound-placement-service-fee/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon's inbound placement service fee depends on how you split FBA shipments. Compare the three options, see when you are charged and check the bill.
+- Sections: What are the three options? / When are you charged? / How do you choose? / What if the charge looks wrong? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Low Inventory Level Fee Explained
+- URL: https://www.appeal-edge.com/blog/amazon-low-inventory-level-fee/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon's low inventory level fee hits FBA stock below 28 days of supply. See how it works today, what changes on February 1, 2027 and how to plan.
+- Sections: What are days of supply? / How do you avoid the fee? / What should you do about old stock? / What if receiving delays caused it? / Frequently asked questions / Or scan your notice first.
+
+### Amazon On Time Delivery Rate: Protect It
+- URL: https://www.appeal-edge.com/blog/amazon-on-time-delivery-rate/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon needs a 90% On Time Delivery Rate on seller fulfilled orders. Learn how it is enforced, how to protect it and what to do if listings go inactive.
+- Sections: What happens below 90%? / How do you protect the rate? / What should you do if listings are inactive? / Is it the same as late shipment rate? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Patent Complaint and APEX Explained
+- URL: https://www.appeal-edge.com/blog/amazon-patent-complaint-apex-explained/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Received an Amazon patent complaint or APEX notice? Understand the neutral evaluation, the deadline, the deposit and your choices before you respond.
+- Sections: How does APEX work? / What happens if you do not respond? / What are your choices? / What should you collect first? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Proof of Address Rejected: What Now
+- URL: https://www.appeal-edge.com/blog/amazon-proof-of-address-rejected/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon rejected your proof of address? Check the date, name and address match, document type and file quality before you send it again.
+- Sections: Which bills are usually accepted? / Why was it rejected? / How do you fix it? / What if the bill is in someone else's name? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Return Dissatisfaction Rate: Fix It
+- URL: https://www.appeal-edge.com/blog/amazon-return-dissatisfaction-rate/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Amazon Return Dissatisfaction Rate tracks how buyers rate your return handling. Cut late replies, wrong rejections and poor feedback on returns.
+- Sections: What pushes the rate up? / How do you fix it? / How do you find the pattern? / Why does it matter? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Sales Rank Abuse: How to Appeal
+- URL: https://www.appeal-edge.com/blog/amazon-sales-rank-manipulation-appeal/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Suspended for sales rank or search manipulation? Learn what counts, how agencies cause it and how to build an honest appeal with evidence.
+- Sections: What counts as manipulation? / What should you investigate? / What goes in the appeal? / Are coupons still allowed? / Frequently asked questions / Or scan your notice first.
+
+### Amazon Seller Fulfilled Prime Trial Problems
+- URL: https://www.appeal-edge.com/blog/amazon-seller-fulfilled-prime-requirements/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Thinking about Seller Fulfilled Prime or struggling in the trial? See what Amazon checks, how the 30 day trial works and how to stay eligible.
+- Sections: What does Amazon look at? / How do you prepare? / Why do sellers fail? / Can you use FBA instead? / Frequently asked questions / Or scan your notice first.
+
+### Wrong Amazon Category: How to Change It
+- URL: https://www.appeal-edge.com/blog/change-amazon-product-category-browse-node/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: Product in the wrong Amazon category? See how it hurts sales and fees, how to change the browse node and what to send when the edit will not stick.
+- Sections: How do you know it is wrong? / How do you change it? / What if Amazon rejects the edit? / Could a wrong category break policy? / Frequently asked questions / Or scan your notice first.
+
+### Create Amazon Variations the Right Way
+- URL: https://www.appeal-edge.com/blog/how-to-create-amazon-variation-family/
+- Topic: Appeal process, timelines and costs
+- Published: 2026-12-30
+- Summary: How to create an Amazon variation family correctly: pick a valid theme, build the parent and children and avoid the abuse that gets accounts flagged.
+- Sections: What belongs in one family? / How do you build it? / How do you add existing ASINs? / Why does it fail? / Frequently asked questions / Or scan your notice first.
+
 ### Amazon A to z Claim: How to Respond
 - URL: https://www.appeal-edge.com/blog/amazon-a-to-z-claim-how-to-respond/
 - Topic: Appeal process, timelines and costs
